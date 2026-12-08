@@ -1,0 +1,11 @@
+numpy>=1.26,<3
+pandas>=2.1
+scikit-learn>=1.4,<2
+pymatgen>=2024.6
+matminer>=0.9.3
+rdkit>=2024.3
+PyMuPDF>=1.24
+openai>=1.50
+sentence-transformers>=3.0
+matplotlib>=3.7,<4
+networkx>=3.0,<4
