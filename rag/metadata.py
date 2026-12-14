@@ -45,7 +45,7 @@ lf_sub = {"Tin_based_perovskite", "Ge_based_perovskite", "lead_free_vacancy_orde
 REVIEW_RE = re.compile(r'\b(review|perspectives?|overview|progress|recent advances)\b',re.I)
 REFS_RE = re.compile(r'^\s*(references|bibliography)\s*$',re.I|re.M)
 
-DASHES = str.maketrans({char: '-' for char in '\u2010\u2011\u2012\u2013\u2014\u2212'})
+DASHES = str.maketrans({char: '-' for char in '\u2010\u2011\u2012\u2013\u2014\u2212'})  # Normalize various Unicode dashes signs to standard ASCII hyphen
 
 _WS_RE = re.compile(r'\s+')
 _HTML_TAG_RE = re.compile(r'<[^>]+>')
